@@ -79,7 +79,7 @@ void loop()
   delay(200);
 }
 ```
-# Circuit Diagram
+## Circuit Diagram
 ![Smart Dustbin Circuit Diagram](Images/smart-dustbin-using-uno.png)
 # Project Outcome
 Successfully developed an automatic touch-free smart dustbin prototype using Arduino UNO, an ultrasonic sensor, and a servo motor.
