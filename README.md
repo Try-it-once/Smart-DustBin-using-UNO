@@ -16,12 +16,15 @@ The system detects a person who comes closer to the dustbin and automatically op
 4.	The lid remains open for 3 seconds.
 5.	The servo motor automatically closes the lid.
 # Circuit Connections
-Component	Arduino UNO Pin
-HC-SR04   VCC	        5V
-HC-SR04   GND	        GND
-HC-SR04   TRIG	      PIN9
-HC-SR04   ECHO	      PIN10
-Servo Control	        PIN6
+| Component | Arduino UNO Pin |
+|---|---|
+| HC-SR04 VCC | 5V |
+| HC-SR04 GND | GND |
+| HC-SR04 TRIG | D9 |
+| HC-SR04 ECHO | D10 |
+| Servo Control | D6 |
+| Servo GND | GND |
+| Servo Power | 5V |
 ## Arduino Source Code
 
 The following Arduino program controls the ultrasonic
